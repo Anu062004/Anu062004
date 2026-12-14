@@ -1,19 +1,14 @@
 {
   "username": "Anu062004",
   "range": {
-    "from": "2025-12-14",
-    "to": "2026-12-13"
+    "from": "2025-12-15",
+    "to": "2026-12-14"
   },
-  "fetched_at": "2026-12-13T13:18:09.776678+00:00",
-  "total": 890,
-  "current_streak": 0,
+  "fetched_at": "2026-12-14T13:56:31.588768+00:00",
+  "total": 891,
+  "current_streak": 1,
   "longest_streak": 40,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-15",
       "count": 0,
@@ -1833,6 +1828,11 @@
       "date": "2026-12-13",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "level": 1
     }
   ]
 }
